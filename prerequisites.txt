@@ -1,5 +1,5 @@
 ====================================================================
-Vercel Deployment Requirements & Configuration
+Vercel Deployment Prerequisites & Configuration
 ====================================================================
 
 For frontend applications (React + Vite + Tailwind CSS), Vercel uses Node.js and npm dependencies defined in "package.json". 
