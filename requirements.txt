@@ -1,0 +1,22 @@
+System Requirements & Prerequisites:
+-----------------------------------
+1. Node.js (Version 18.0.0 or higher)
+2. npm (Version 9.0.0 or higher)
+
+All application library requirements are defined in "package.json" and installed via npm.
+
+Key Dependencies:
+-----------------
+- react (^18.3.1)
+- react-dom (^18.3.1)
+- three (^0.174.0)
+- @react-three/fiber (^8.18.0)
+- @react-three/drei (^9.122.0)
+- framer-motion (^12.4.7)
+- lucide-react (^0.479.0)
+
+Dev Dependencies:
+-----------------
+- tailwindcss (^4.3.2)
+- @tailwindcss/vite (^4.3.2)
+- vite (^5.4.10)
