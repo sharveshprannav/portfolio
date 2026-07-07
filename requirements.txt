@@ -1,22 +1,33 @@
-System Requirements & Prerequisites:
------------------------------------
-1. Node.js (Version 18.0.0 or higher)
-2. npm (Version 9.0.0 or higher)
+====================================================================
+Vercel Deployment Requirements & Configuration
+====================================================================
 
-All application library requirements are defined in "package.json" and installed via npm.
+For frontend applications (React + Vite + Tailwind CSS), Vercel uses Node.js and npm dependencies defined in "package.json". 
 
-Key Dependencies:
------------------
-- react (^18.3.1)
-- react-dom (^18.3.1)
-- three (^0.174.0)
-- @react-three/fiber (^8.18.0)
-- @react-three/drei (^9.122.0)
-- framer-motion (^12.4.7)
-- lucide-react (^0.479.0)
+Prerequisites for Vercel Deployment:
+------------------------------------
+1. Node.js Version: 18.x or 20.x (Recommended: 20.x)
+2. Package Manager: npm (configured automatically by Vercel)
 
-Dev Dependencies:
------------------
-- tailwindcss (^4.3.2)
-- @tailwindcss/vite (^4.3.2)
-- vite (^5.4.10)
+Deployment Configuration Files Created:
+---------------------------------------
+1. "package.json"  - Lists all React 19, Three.js, and Framer Motion dependencies.
+2. ".npmrc"        - Ensures Vercel builds use "legacy-peer-deps=true" to prevent dependency resolution errors.
+3. "vercel.json"   - Standard Vercel configuration specifying build commands and clean URLs.
+
+Steps to Deploy on Vercel:
+--------------------------
+1. Push this codebase to your GitHub repository:
+   https://github.com/sharveshprannav/sharvesh-portfolio
+
+2. Log in to Vercel (https://vercel.com/) and click "Add New" > "Project".
+
+3. Import your repository "sharvesh-portfolio".
+
+4. Vercel will auto-detect "Vite" as the framework:
+   - Build Command: npm run build
+   - Output Directory: dist
+   - Install Command: npm install
+
+5. Click "Deploy". The site will build and be live under a vercel.app domain.
+====================================================================
